@@ -6,3 +6,7 @@ WSDL4J is described as "The Web Services Description Language for Java Toolkit (
 
 "WSDL, that's an anchronym i haven't heard in almost ten years."
 "Still big in the enterprise world" - comments on the Internet.
+
+TODO:
+* Add documentation about how to use libre-wsdl4j in an existing legacy project.
+* Add documentation about how to use libre-wsdl4j in a new project, possible treatment, and 1800-number for help.
