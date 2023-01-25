@@ -1,4 +1,4 @@
-# How to publish a release of[libre-wsdl4j](https://github.com/librewsdl4j/libre-wsdl4j) to Maven Central
+# How to publish a release of libre-wsdl4j to Maven Central
 
 ## First, make sure you have a JIRA account
 
